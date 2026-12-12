@@ -1,0 +1,11 @@
+{
+  "name": "fb-cookie-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@dongdev/fca-unofficial": "^4.0.3"
+  }
+}
